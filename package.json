@@ -1,0 +1,17 @@
+{
+  "name": "afl2-microservice-auth",
+  "version": "1.0.0",
+  "description": "Simple login, register, and dashboard web app using Fastify, PostgreSQL, Nginx load balancer, and Docker Compose",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/formbody": "^8.0.2",
+    "fastify": "^5.2.1",
+    "pg": "^8.13.3"
+  }
+}
